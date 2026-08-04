@@ -33,12 +33,12 @@ O BankMoz é um sistema bancário desenvolvido em Java, projetado para gerenciar
 
 3. Compile os arquivos fonte:
    ```bash
-   javac *.java
+   javac BankMoz.java
    ```
 
 4. Execute a classe principal:
    ```bash
-   java Main
+   java BankMoz
    ```
 
 ## Licença
